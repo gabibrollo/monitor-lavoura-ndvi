@@ -1,0 +1,9 @@
+streamlit~=1.50
+anthropic~=2.25
+pystac-client~=0.9
+rasterio~=1.5
+numpy~=2.1
+pandas>=2.2
+matplotlib~=3.10
+certifi
+python-dotenv
